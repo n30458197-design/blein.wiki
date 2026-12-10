@@ -1,0 +1,5 @@
+como usar blein
+
+|windows|macos|linux
+|descarga blein.exe|no esta disponible|no esta disponible|
+|abre blein.exe (si te aparece un aviso de smartscreen presiona mas informacion>ejecutar de todas formas)|no esta disponible|no esta disponible|
